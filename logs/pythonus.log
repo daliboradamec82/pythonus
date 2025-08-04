@@ -1,0 +1,207 @@
+2025-07-31 10:38:23,447 - root - INFO - lifespan:462 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:38:23,524 - root - INFO - lifespan:469 - ✅ MongoDB connected
+2025-07-31 10:38:23,534 - root - INFO - lifespan:474 - ✅ Redis connected
+2025-07-31 10:38:23,540 - root - ERROR - lifespan:480 - ❌ Database connection failed: object NoneType can't be used in 'await' expression
+2025-07-31 10:39:27,518 - root - INFO - lifespan:462 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:39:27,668 - root - INFO - lifespan:469 - ✅ MongoDB connected
+2025-07-31 10:39:27,685 - root - INFO - lifespan:474 - ✅ Redis connected
+2025-07-31 10:40:10,370 - root - INFO - get_users:549 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:40:10,372 - root - ERROR - get_users:565 - ❌ Error fetching users: 'Provide' object has no attribute 'get_users'
+2025-07-31 10:40:54,010 - root - INFO - lifespan:487 - 🛑 Shutting down Pythonus application...
+2025-07-31 10:41:03,352 - root - INFO - lifespan:462 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:41:03,457 - root - INFO - lifespan:469 - ✅ MongoDB connected
+2025-07-31 10:41:03,471 - root - INFO - lifespan:474 - ✅ Redis connected
+2025-07-31 10:41:07,304 - root - INFO - get_users:549 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:41:07,305 - root - INFO - get_users:550 - 🔧 UserService type: <class 'dependency_injector.wiring.Provide'>
+2025-07-31 10:41:07,312 - root - INFO - get_users:551 - 🔧 UserService methods: ['__IS_MARKER__', '__call__', '__class__', '__class_getitem__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__orig_bases__', '__parameters__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__slots__', '__str__', '__subclasshook__', '__weakref__', '_is_protocol', 'modifier', 'provider']
+2025-07-31 10:41:07,312 - root - ERROR - get_users:568 - ❌ Error fetching users: 'Provide' object has no attribute 'get_users'
+2025-07-31 10:41:07,313 - root - ERROR - get_users:569 - ❌ Error type: <class 'AttributeError'>
+2025-07-31 10:41:07,313 - root - ERROR - get_users:570 - ❌ Error details: 'Provide' object has no attribute 'get_users'
+2025-07-31 10:41:38,930 - root - INFO - get_users:549 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:41:38,930 - root - INFO - get_users:550 - 🔧 UserService type: <class 'dependency_injector.wiring.Provide'>
+2025-07-31 10:41:38,930 - root - INFO - get_users:551 - 🔧 UserService methods: ['__IS_MARKER__', '__call__', '__class__', '__class_getitem__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__orig_bases__', '__parameters__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__slots__', '__str__', '__subclasshook__', '__weakref__', '_is_protocol', 'modifier', 'provider']
+2025-07-31 10:41:38,930 - root - ERROR - get_users:568 - ❌ Error fetching users: 'Provide' object has no attribute 'get_users'
+2025-07-31 10:41:38,931 - root - ERROR - get_users:569 - ❌ Error type: <class 'AttributeError'>
+2025-07-31 10:41:38,931 - root - ERROR - get_users:570 - ❌ Error details: 'Provide' object has no attribute 'get_users'
+2025-07-31 10:41:48,567 - root - INFO - lifespan:487 - 🛑 Shutting down Pythonus application...
+2025-07-31 10:42:02,835 - root - INFO - lifespan:462 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:42:03,001 - root - INFO - lifespan:469 - ✅ MongoDB connected
+2025-07-31 10:42:03,042 - root - INFO - lifespan:474 - ✅ Redis connected
+2025-07-31 10:42:35,465 - root - INFO - get_users:547 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:42:35,482 - root - INFO - get_users:551 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:42:35,482 - root - INFO - get_users:552 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:42:35,498 - root - INFO - get_users:555 - ✅ Successfully fetched 3 users
+2025-07-31 10:42:35,521 - root - ERROR - get_users:568 - ❌ Error fetching users: 1 validation error for UserResponse
+username
+  String should match pattern '^[a-zA-Z0-9_]+$' [type=string_pattern_mismatch, input_value='dalibor@daasystems.it', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/string_pattern_mismatch
+2025-07-31 10:42:35,522 - root - ERROR - get_users:569 - ❌ Error type: <class 'pydantic_core._pydantic_core.ValidationError'>
+2025-07-31 10:42:35,522 - root - ERROR - get_users:570 - ❌ Error details: 1 validation error for UserResponse
+username
+  String should match pattern '^[a-zA-Z0-9_]+$' [type=string_pattern_mismatch, input_value='dalibor@daasystems.it', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/string_pattern_mismatch
+2025-07-31 10:43:49,476 - root - INFO - lifespan:466 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:43:49,657 - root - INFO - lifespan:473 - ✅ MongoDB connected
+2025-07-31 10:43:49,666 - root - INFO - lifespan:478 - ✅ Redis connected
+2025-07-31 10:43:52,415 - root - INFO - get_users:551 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:43:52,440 - root - INFO - get_users:555 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:43:52,466 - root - INFO - get_users:556 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:43:52,513 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:43:52,513 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:43:52,513 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:43:52,514 - root - INFO - get_users:559 - ✅ Successfully fetched 3 users
+2025-07-31 10:43:52,537 - root - ERROR - get_users:572 - ❌ Error fetching users: 1 validation error for UserResponse
+username
+  String should match pattern '^[a-zA-Z0-9_]+$' [type=string_pattern_mismatch, input_value='dalibor@daasystems.it', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/string_pattern_mismatch
+2025-07-31 10:43:52,538 - root - ERROR - get_users:573 - ❌ Error type: <class 'pydantic_core._pydantic_core.ValidationError'>
+2025-07-31 10:43:52,540 - root - ERROR - get_users:574 - ❌ Error details: 1 validation error for UserResponse
+username
+  String should match pattern '^[a-zA-Z0-9_]+$' [type=string_pattern_mismatch, input_value='dalibor@daasystems.it', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/string_pattern_mismatch
+2025-07-31 10:44:21,599 - root - INFO - lifespan:466 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:44:21,781 - root - INFO - lifespan:473 - ✅ MongoDB connected
+2025-07-31 10:44:21,800 - root - INFO - lifespan:478 - ✅ Redis connected
+2025-07-31 10:45:07,484 - root - INFO - lifespan:471 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:45:07,614 - root - INFO - lifespan:478 - ✅ MongoDB connected
+2025-07-31 10:45:07,621 - root - INFO - lifespan:483 - ✅ Redis connected
+2025-07-31 10:45:10,872 - root - INFO - get_users:556 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:45:10,886 - root - INFO - get_users:560 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:45:10,886 - root - INFO - get_users:561 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:45:10,886 - root - INFO - get_users:285 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:45:10,900 - root - INFO - get_users:289 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:45:10,900 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:45:10,900 - root - INFO - get_users:291 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:45:10,901 - root - INFO - get_users:289 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:45:10,901 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:45:10,901 - root - INFO - get_users:291 - 👤 Created user: username='dalibor@daasystems.it', email='dalibor@daasystems.it'
+2025-07-31 10:45:10,901 - root - INFO - get_users:289 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:45:10,902 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:45:10,902 - root - INFO - get_users:291 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:45:10,902 - root - INFO - get_users:293 - ✅ get_users returning 3 users
+2025-07-31 10:45:10,902 - root - INFO - get_users:564 - ✅ Successfully fetched 3 users
+2025-07-31 10:45:10,914 - root - ERROR - get_users:577 - ❌ Error fetching users: 1 validation error for UserResponse
+username
+  String should match pattern '^[a-zA-Z0-9_]+$' [type=string_pattern_mismatch, input_value='dalibor@daasystems.it', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/string_pattern_mismatch
+2025-07-31 10:45:10,915 - root - ERROR - get_users:578 - ❌ Error type: <class 'pydantic_core._pydantic_core.ValidationError'>
+2025-07-31 10:45:10,915 - root - ERROR - get_users:579 - ❌ Error details: 1 validation error for UserResponse
+username
+  String should match pattern '^[a-zA-Z0-9_]+$' [type=string_pattern_mismatch, input_value='dalibor@daasystems.it', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.5/v/string_pattern_mismatch
+2025-07-31 10:46:31,207 - root - INFO - lifespan:473 - 🚀 Starting modern Pythonus application...
+2025-07-31 10:46:31,358 - root - INFO - lifespan:480 - ✅ MongoDB connected
+2025-07-31 10:46:31,369 - root - INFO - lifespan:485 - ✅ Redis connected
+2025-07-31 10:46:33,526 - root - INFO - get_users:558 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:46:33,540 - root - INFO - get_users:562 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:46:33,541 - root - INFO - get_users:563 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:46:33,541 - root - INFO - get_users:287 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:46:33,555 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:46:33,556 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:46:33,556 - root - INFO - get_users:293 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:46:33,557 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:46:33,559 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:46:33,559 - root - INFO - from_dict:166 - 🔄 Same email in both fields - new username: 'dalibor', email: 'dalibor@daasystems.it'
+2025-07-31 10:46:33,559 - root - INFO - get_users:293 - 👤 Created user: username='dalibor', email='dalibor@daasystems.it'
+2025-07-31 10:46:33,560 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:46:33,560 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:46:33,561 - root - INFO - get_users:293 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:46:33,562 - root - INFO - get_users:295 - ✅ get_users returning 3 users
+2025-07-31 10:46:33,562 - root - INFO - get_users:566 - ✅ Successfully fetched 3 users
+2025-07-31 10:47:04,910 - root - INFO - get_users:558 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:47:04,911 - root - INFO - get_users:562 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:47:04,911 - root - INFO - get_users:563 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:47:04,912 - root - INFO - get_users:287 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:47:04,913 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:47:04,914 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:47:04,914 - root - INFO - get_users:293 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:47:04,915 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:47:04,915 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:04,916 - root - INFO - from_dict:166 - 🔄 Same email in both fields - new username: 'dalibor', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:04,917 - root - INFO - get_users:293 - 👤 Created user: username='dalibor', email='dalibor@daasystems.it'
+2025-07-31 10:47:04,917 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:47:04,917 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:47:04,918 - root - INFO - get_users:293 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:47:04,918 - root - INFO - get_users:295 - ✅ get_users returning 3 users
+2025-07-31 10:47:04,918 - root - INFO - get_users:566 - ✅ Successfully fetched 3 users
+2025-07-31 10:47:39,341 - root - INFO - get_users:558 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:47:39,342 - root - INFO - get_users:562 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:47:39,343 - root - INFO - get_users:563 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:47:39,343 - root - INFO - get_users:287 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:47:39,345 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:47:39,345 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:47:39,346 - root - INFO - get_users:293 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:47:39,347 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:47:39,348 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:39,348 - root - INFO - from_dict:166 - 🔄 Same email in both fields - new username: 'dalibor', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:39,348 - root - INFO - get_users:293 - 👤 Created user: username='dalibor', email='dalibor@daasystems.it'
+2025-07-31 10:47:39,349 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:47:39,349 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:47:39,350 - root - INFO - get_users:293 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:47:39,350 - root - INFO - get_users:295 - ✅ get_users returning 3 users
+2025-07-31 10:47:39,350 - root - INFO - get_users:566 - ✅ Successfully fetched 3 users
+2025-07-31 10:47:48,958 - root - INFO - get_users:558 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:47:48,960 - root - INFO - get_users:562 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:47:48,960 - root - INFO - get_users:563 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:47:48,960 - root - INFO - get_users:287 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:47:48,980 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:47:48,983 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:47:48,984 - root - INFO - get_users:293 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:47:48,985 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:47:48,985 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:48,986 - root - INFO - from_dict:166 - 🔄 Same email in both fields - new username: 'dalibor', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:48,987 - root - INFO - get_users:293 - 👤 Created user: username='dalibor', email='dalibor@daasystems.it'
+2025-07-31 10:47:48,987 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:47:48,987 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:47:48,988 - root - INFO - get_users:293 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:47:48,988 - root - INFO - get_users:295 - ✅ get_users returning 3 users
+2025-07-31 10:47:48,989 - root - INFO - get_users:566 - ✅ Successfully fetched 3 users
+2025-07-31 10:47:48,995 - root - INFO - get_users:558 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:47:48,996 - root - INFO - get_users:562 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:47:48,996 - root - INFO - get_users:563 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:47:48,997 - root - INFO - get_users:287 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:47:49,001 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:47:49,002 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:47:49,002 - root - INFO - get_users:293 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:47:49,002 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:47:49,002 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:49,003 - root - INFO - from_dict:166 - 🔄 Same email in both fields - new username: 'dalibor', email: 'dalibor@daasystems.it'
+2025-07-31 10:47:49,003 - root - INFO - get_users:293 - 👤 Created user: username='dalibor', email='dalibor@daasystems.it'
+2025-07-31 10:47:49,004 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:47:49,004 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:47:49,004 - root - INFO - get_users:293 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:47:49,004 - root - INFO - get_users:295 - ✅ get_users returning 3 users
+2025-07-31 10:47:49,005 - root - INFO - get_users:566 - ✅ Successfully fetched 3 users
+2025-07-31 10:49:41,647 - root - INFO - get_users:558 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:49:41,652 - root - INFO - get_users:562 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:49:41,653 - root - INFO - get_users:563 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:49:41,654 - root - INFO - get_users:287 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:49:41,663 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:49:41,664 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:49:41,667 - root - INFO - get_users:293 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:49:41,667 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:49:41,668 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:49:41,668 - root - INFO - from_dict:166 - 🔄 Same email in both fields - new username: 'dalibor', email: 'dalibor@daasystems.it'
+2025-07-31 10:49:41,668 - root - INFO - get_users:293 - 👤 Created user: username='dalibor', email='dalibor@daasystems.it'
+2025-07-31 10:49:41,668 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:49:41,668 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:49:41,669 - root - INFO - get_users:293 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:49:41,669 - root - INFO - get_users:295 - ✅ get_users returning 3 users
+2025-07-31 10:49:41,669 - root - INFO - get_users:566 - ✅ Successfully fetched 3 users
+2025-07-31 10:49:41,684 - root - INFO - get_users:558 - 📋 Fetching users (skip=0, limit=100)
+2025-07-31 10:49:41,694 - root - INFO - get_users:562 - 🔧 UserService type: <class '__main__.UserService'>
+2025-07-31 10:49:41,694 - root - INFO - get_users:563 - 🔧 UserService methods: ['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__format__', '__ge__', '__getattribute__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__str__', '__subclasshook__', '__weakref__', 'collection', 'create_user', 'db', 'get_user_by_email', 'get_user_by_id', 'get_user_by_username', 'get_users']
+2025-07-31 10:49:41,694 - root - INFO - get_users:287 - 🔍 UserService.get_users called with skip=0, limit=100
+2025-07-31 10:49:41,701 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3d7e3b6ea091d54fa2f0'), 'username': 'testuser7', 'email': 'test7@example.com', 'password': '$2b$12$lXl4A812DuGgRQtc1h/WxuCAxu0I1TGxmGjqB2pg3ktZXY6cS7P.S', 'role': 'user', 'created_at': '2025-07-30T15:42:54.682432', 'updated_at': '2025-07-30T15:42:54.682432'}
+2025-07-31 10:49:41,702 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'testuser7', email: 'test7@example.com'
+2025-07-31 10:49:41,703 - root - INFO - get_users:293 - 👤 Created user: username='testuser7', email='test7@example.com'
+2025-07-31 10:49:41,703 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688a3e0a3b6ea091d54fa2f1'), 'username': 'dalibor@daasystems.it', 'email': 'dalibor@daasystems.it', 'password': '$2b$12$lNaV9y9dp8RR6IMLkHrS0.ySccJvsOa0fU0ZnLIs4mfN9XSK3doGm', 'role': 'admin', 'created_at': '2025-07-30T15:45:14.429629', 'updated_at': '2025-07-30T15:45:14.429629'}
+2025-07-31 10:49:41,703 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'dalibor@daasystems.it', email: 'dalibor@daasystems.it'
+2025-07-31 10:49:41,709 - root - INFO - from_dict:166 - 🔄 Same email in both fields - new username: 'dalibor', email: 'dalibor@daasystems.it'
+2025-07-31 10:49:41,710 - root - INFO - get_users:293 - 👤 Created user: username='dalibor', email='dalibor@daasystems.it'
+2025-07-31 10:49:41,712 - root - INFO - get_users:291 - 📄 Processing document: {'_id': ObjectId('688b1c60418419cb684ec041'), 'username': 'test', 'email': 'test@test.com', 'password': '$2b$12$vPIoAlnuvl2JqRfoLEihQ.FEgEb.6q0/5KU9Dn9sqDA0rxGHHKmX6', 'role': 'user', 'created_at': '2025-07-31T07:33:52.763361', 'updated_at': '2025-07-31T07:33:52.763361'}
+2025-07-31 10:49:41,714 - root - INFO - from_dict:153 - 🔍 from_dict - original username: 'test', email: 'test@test.com'
+2025-07-31 10:49:41,714 - root - INFO - get_users:293 - 👤 Created user: username='test', email='test@test.com'
+2025-07-31 10:49:41,718 - root - INFO - get_users:295 - ✅ get_users returning 3 users
+2025-07-31 10:49:41,718 - root - INFO - get_users:566 - ✅ Successfully fetched 3 users
+2025-08-04 10:13:10,502 - root - INFO - lifespan:498 - 🛑 Shutting down Pythonus application...

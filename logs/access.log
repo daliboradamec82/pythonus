@@ -1,0 +1,708 @@
+[2025-07-30 14:37:51] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 14:46:39] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 14:47:53] [INFO] Request received  | {'method': 'GET', 'path': '/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 14:47:53] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 14:48:15] [INFO] Request received  | {'method': 'GET', 'path': '/api/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 14:48:15] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 14:48:26] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 14:48:26] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:14:33] [INFO] Request received  | {'method': 'GET', 'path': '/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:14:33] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:14:51] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 15:14:56] [INFO] Request received  | {'method': 'GET', 'path': '/api/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:14:57] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:15:10] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:15:10] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:16:02] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:16:02] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:23:10] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 15:23:33] [INFO] Request received  | {'method': 'GET', 'path': '/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:23:33] [INFO] Response sent  | {'status_code': 200, 'content_length': 118}
+[2025-07-30 15:23:40] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:23:41] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:23:46] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:23:46] [INFO] Response sent  | {'status_code': 200, 'content_length': 80}
+[2025-07-30 15:23:54] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:23:54] [INFO] Response sent  | {'status_code': 200, 'content_length': 46}
+[2025-07-30 15:23:59] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:23:59] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 15:24:07] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:24:08] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:24:16] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:24:16] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 15:24:24] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:24:24] [INFO] Response sent  | {'status_code': 200, 'content_length': 72}
+[2025-07-30 15:24:31] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/refresh', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:24:31] [INFO] Response sent  | {'status_code': 200, 'content_length': 76}
+[2025-07-30 15:24:36] [INFO] Request received  | {'method': 'DELETE', 'path': '/api/auth/logout', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 15:24:36] [INFO] Response sent  | {'status_code': 404, 'content_length': 31}
+[2025-07-30 17:12:07] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:12:07] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:12:07] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:12:07] [INFO] Response sent  | {'status_code': 200, 'content_length': 80}
+[2025-07-30 17:15:01] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:15:01] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:15:01] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:15:02] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 17:19:02] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:19:15] [INFO] Request received  | {'method': 'HEAD', 'path': '/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:19:15] [INFO] Response sent  | {'status_code': 200, 'content_length': 118}
+[2025-07-30 17:19:23] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:19:24] [INFO] Response sent  | {'status_code': 200, 'content_length': 681}
+[2025-07-30 17:19:36] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:19:36] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:19:36] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:19:37] [INFO] Response sent  | {'status_code': 200, 'content_length': 719}
+[2025-07-30 17:19:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:19:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:19:41] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:19:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 80}
+[2025-07-30 17:19:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:19:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:19:58] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:19:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 80}
+[2025-07-30 17:20:53] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:20:53] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:20:53] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:20:54] [INFO] Response sent  | {'status_code': 200, 'content_length': 717}
+[2025-07-30 17:23:34] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:23:34] [INFO] Response sent  | {'status_code': 200, 'content_length': 46}
+[2025-07-30 17:23:45] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:23:45] [INFO] Response sent  | {'status_code': 200, 'content_length': 681}
+[2025-07-30 17:26:29] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:26:56] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:26:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 681}
+[2025-07-30 17:27:31] [INFO] Request received  | {'method': 'GET', 'path': '/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:27:31] [INFO] Response sent  | {'status_code': 200, 'content_length': 118}
+[2025-07-30 17:27:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:27:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 118}
+[2025-07-30 17:29:05] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:29:13] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:29:14] [INFO] Response sent  | {'status_code': 200, 'content_length': 685}
+[2025-07-30 17:30:47] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:30:55] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:30:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 685}
+[2025-07-30 17:31:03] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:31:03] [INFO] Response sent  | {'status_code': 200, 'content_length': 80}
+[2025-07-30 17:31:39] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:36:23] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:37:33] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:37:38] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:37:38] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 17:38:43] [INFO] Request received  | {'method': 'GET', 'path': '/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:38:43] [INFO] Response sent  | {'status_code': 200, 'content_length': 118}
+[2025-07-30 17:38:53] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:38:53] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 17:39:31] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:40:03] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:40:03] [INFO] Response sent  | {'status_code': 500, 'content_length': 37}
+[2025-07-30 17:41:28] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:41:49] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:41:49] [INFO] Response sent  | {'status_code': 200, 'content_length': 199}
+[2025-07-30 17:42:44] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:42:54] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:42:54] [INFO] Response sent  | {'status_code': 200, 'content_length': 765}
+[2025-07-30 17:43:04] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:43:05] [INFO] Response sent  | {'status_code': 200, 'content_length': 753}
+[2025-07-30 17:43:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:43:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 237}
+[2025-07-30 17:43:58] [INFO] Request received  | {'method': 'GET', 'path': '/health', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-30 17:43:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 118}
+[2025-07-30 17:45:13] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:45:14] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:45:14] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:45:14] [INFO] Response sent  | {'status_code': 200, 'content_length': 799}
+[2025-07-30 17:45:17] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:45:17] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:45:17] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:45:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 787}
+[2025-07-30 17:47:03] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:03] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:47:03] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 787}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:47:04] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:47:04] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:48:25] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:48:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:48:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:51:49] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:49] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:49] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:49] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:49] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:49] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:49] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:50] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:50] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:50] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:51:50] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:51:50] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:51:56] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:51:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:52:02] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:52:02] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:56:41] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:56:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:58:08] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:58:08] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:58:08] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:58:08] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:58:08] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:58:08] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:58:08] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 17:58:08] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 17:58:08] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:58:08] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 17:58:08] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 17:58:08] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:02:28] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:02:28] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:02:28] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:02:28] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:02:28] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:02:28] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:02:28] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:02:28] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 787}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:56:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:56:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:12] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:12] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:16] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:16] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:16] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:16] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:57:16] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:57:16] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:16] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:16] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:16] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-30 18:57:16] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:16] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-30 18:57:16] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-30 18:57:34] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/logout', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-30 18:57:34] [INFO] Response sent  | {'status_code': 404, 'content_length': 31}
+[2025-07-31 08:43:38] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:38] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:38] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 787}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:40] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:40] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:42] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:42] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:42] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:42] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 787}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:43:44] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:43:44] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:51] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:46:51] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:51] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:51] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:51] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:46:51] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:46:52] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:46:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 08:47:58] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 272}
+[2025-07-31 08:47:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 447}
+[2025-07-31 09:25:54] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-31 09:27:01] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:27:01] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:27:03] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:27:05] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:30:53] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-31 09:30:56] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:30:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:30:56] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:30:56] [INFO] Response sent  | {'status_code': 200, 'content_length': 159}
+[2025-07-31 09:31:00] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:31:00] [INFO] Response sent  | {'status_code': 200, 'content_length': 159}
+[2025-07-31 09:31:59] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:31:59] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:31:59] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:31:59] [INFO] Response sent  | {'status_code': 200, 'content_length': 159}
+[2025-07-31 09:33:38] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-31 09:33:38] [INFO] Response sent  | {'status_code': 200, 'content_length': 74}
+[2025-07-31 09:33:43] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-31 09:33:43] [INFO] Response sent  | {'status_code': 200, 'content_length': 74}
+[2025-07-31 09:33:52] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/register', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-31 09:33:52] [INFO] Response sent  | {'status_code': 200, 'content_length': 992}
+[2025-07-31 09:34:28] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'curl/8.4.0'}
+[2025-07-31 09:34:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 992}
+[2025-07-31 09:35:23] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:35:23] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:35:23] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:35:23] [INFO] Response sent  | {'status_code': 200, 'content_length': 159}
+[2025-07-31 09:36:46] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:36:46] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:36:46] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:36:46] [INFO] Response sent  | {'status_code': 200, 'content_length': 121}
+[2025-07-31 09:37:41] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:37:41] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:37:41] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:37:42] [INFO] Response sent  | {'status_code': 200, 'content_length': 74}
+[2025-07-31 09:39:49] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-31 09:39:57] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:39:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:39:58] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:39:58] [INFO] Response sent  | {'status_code': 200, 'content_length': 74}
+[2025-07-31 09:40:05] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:40:05] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:40:05] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:40:05] [INFO] Response sent  | {'status_code': 200, 'content_length': 74}
+[2025-07-31 09:40:07] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:40:07] [INFO] Response sent  | {'status_code': 200, 'content_length': 74}
+[2025-07-31 09:41:17] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:17] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:41:17] [INFO] Request received  | {'method': 'POST', 'path': '/api/auth/login', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 992}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 09:41:18] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 09:59:37] [INFO] Starting Pythonus server on 0.0.0.0:5000
+[2025-07-31 10:00:29] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:00:29] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:29] [INFO] Response sent  | {'status_code': 200, 'content_length': 68}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:00:30] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:00:30] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:05:21] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:21] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:05:21] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:21] [INFO] Response sent  | {'status_code': 200, 'content_length': 68}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:05:22] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:05:22] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 10:09:39] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:09:39] [INFO] Response sent  | {'status_code': 200, 'content_length': 246}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'OPTIONS', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 200, 'content_length': 0}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:12:10] [INFO] Request received  | {'method': 'GET', 'path': '/api/auth/me', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:12:10] [INFO] Response sent  | {'status_code': 429, 'content_length': 50}
+[2025-07-31 10:16:42] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:16:42] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:16:42] [INFO] Response sent  | {'status_code': 200, 'content_length': 84}
+[2025-07-31 10:16:42] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:16:42] [INFO] Response sent  | {'status_code': 200, 'content_length': 79}
+[2025-07-31 10:16:42] [INFO] Response sent  | {'status_code': 200, 'content_length': 631}
+[2025-07-31 10:16:42] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:16:42] [INFO] Response sent  | {'status_code': 200, 'content_length': 591}
+[2025-07-31 10:19:00] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:19:00] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:19:00] [INFO] Response sent  | {'status_code': 200, 'content_length': 79}
+[2025-07-31 10:19:00] [INFO] Response sent  | {'status_code': 200, 'content_length': 591}
+[2025-07-31 10:19:00] [INFO] Request received  | {'method': 'GET', 'path': '/api/users', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:19:00] [INFO] Request received  | {'method': 'GET', 'path': '/api/positions', 'ip': '127.0.0.1', 'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36'}
+[2025-07-31 10:19:00] [INFO] Response sent  | {'status_code': 200, 'content_length': 591}
+[2025-07-31 10:19:00] [INFO] Response sent  | {'status_code': 200, 'content_length': 79}
+[2025-08-04 10:15:04] [INFO] Starting Pythonus server on 0.0.0.0:5000
